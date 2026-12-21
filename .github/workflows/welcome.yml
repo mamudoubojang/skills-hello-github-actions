@@ -1,3 +1,4 @@
+# Posts a welcome comment whenever a pull request is opened.
 name: Post welcome comment
 on:
   pull_request:
